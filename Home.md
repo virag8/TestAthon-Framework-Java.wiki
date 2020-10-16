@@ -11,4 +11,6 @@ Sample commands:
 
 ## Docker setup for selenium chrome
 * docker pull selenium/standalone-chrome
-* docker run -d -p 4444:4444 --shm-size 2g selenium/standalone-chrome [docker-selenium](https://github.com/SeleniumHQ/docker-selenium)
+* docker run -d -p 4444:4444 --shm-size 2g selenium/standalone-chrome 
+* [docker-selenium](https://github.com/SeleniumHQ/docker-selenium)
+* Command to start Jenkins to support [Extent Report](https://www.qaautomation.co.in/2018/12/fix-for-broken-ui-issue-extent-jenkins.html). `/usr/local/opt/openjdk@11/bin/java -Dmaismtp.starttls.enable=true -Dhudson.model.DirectoryBrowserSupport.CSP="" -jar /usr/local/opt/jenkins-lts/libexec/jenkins.war --httpListenAddress=127.0.0.1 --httpPort=9090`
